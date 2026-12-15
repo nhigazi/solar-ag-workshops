@@ -1,0 +1,809 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Marktumfeld: PV-Markt und Objektgeschäft</title><style>
+body{margin:0;background:#E2E8F0;font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif}
+.duo{display:flex;gap:24px;align-items:stretch;justify-content:center;padding:28px 20px;max-width:1960px;margin:0 auto}
+.duo>.col{flex:1 1 0;min-width:0;display:flex}
+.L{
+    --c-blue: #006EC7;
+    --c-navy: #003B5C;
+    --c-dark: #00263D;
+    --c-light-blue: #E6F1FA;
+    --c-bg: #F4F6F9;
+    --c-card: #FFFFFF;
+    --c-border: #D6E0EB;
+    --c-text: #1E293B;
+    --c-muted: #526071;
+    --c-amber: #E5A900;
+    --c-amber-bg: #FFF8E1;
+    --c-teal: #00857C;
+    --c-red: #C83E37;
+  }.L{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }.L{
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    background-color: #E2E8F0;
+    color: var(--c-text);
+    display: flex;
+    justify-content: center;
+    padding: 32px 16px;
+    line-height: 1.45;
+  }.L .infographic{
+    width: 100%;
+    max-width: 960px;
+    background-color: var(--c-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(0, 38, 61, 0.14);
+    border: 1px solid var(--c-border);
+  }.L /* Header */
+  .header{
+    background:#EAF1F8;color:#00263D;border-bottom:4px solid #003B5C;
+    padding: 32px 40px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+  }.L .header-text h1{
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }.L .header-text p{
+    font-size: 15px;
+    color:#334155;font-weight:400;
+  }.L .b-logo{
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    padding-top: 2px;
+  }.L .b-logo-inner{
+    position: relative;
+    padding-right: 14px;
+    text-align: right;
+  }.L .b-wordmark{
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: #FFFFFF;
+    line-height: 1;
+  }.L .b-se{
+    font-size: 10px;
+    font-weight: 600;
+    color: #CBD5E1;
+    letter-spacing: 1px;
+    margin-top: 2px;
+  }.L .b-bracket{
+    width: 12px;
+    height: 44px;
+    border-right: 2px solid #FFFFFF;
+    border-bottom: 2px solid #FFFFFF;
+    border-bottom-right-radius: 10px;
+  }.L /* Sub-banner */
+  .sub-banner{
+    background-color: var(--c-blue);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 10px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }.L .sub-banner span{
+    background-color: rgba(255, 255, 255, 0.16);
+    padding: 4px 14px;
+    border-radius: 20px;
+    display: inline-block;
+  }.L /* Grid Content */
+  .content{
+    padding: 28px 36px 32px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }.L .card{
+    background-color: var(--c-card);
+    border: 1px solid var(--c-border);
+    border-radius: 10px;
+    padding: 22px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(0, 59, 92, 0.04);
+  }.L .card.full-width{
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    gap: 28px;
+  }.L .card-title{
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--c-dark);
+    margin-bottom: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.2px;
+  }.L .illustration{
+    width: 100%;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+  }.L .card.full-width .illustration{
+    width: 340px;
+    flex-shrink: 0;
+    margin-bottom: 0;
+  }.L .card-body{
+    font-size: 13.5px;
+    color: var(--c-text);
+    margin-bottom: 14px;
+  }.L .badge{
+    display: inline-block;
+    background-color: var(--c-amber-bg);
+    border-left: 4px solid var(--c-amber);
+    color: var(--c-dark);
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 4px;
+  }.L /* Footer */
+  .footer{
+    background-color:#EAF1F8;color:#00263D;border-top:4px solid #003B5C;padding: 20px 36px;
+  }.L .footer-main{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 14.5px;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }.L .footer-tag{
+    background-color: var(--c-amber);
+    color: var(--c-dark);
+    font-weight: 800;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    flex-shrink: 0;
+  }.L .footer-meta{
+    font-size: 11.5px;
+    color:#526071;border-top:1px solid rgba(0,38,61,.15);
+    padding-top: 8px;
+    display: flex;
+    justify-content: space-between;
+  }@media (max-width: 768px) {.L .header{
+      flex-direction: column;
+    }.L .content{
+      grid-template-columns: 1fr;
+    }.L .card.full-width{
+      flex-direction: column;
+      align-items: flex-start;
+    }.L .card.full-width .illustration{
+      width: 100%;
+    }}.R{
+    --c-blue: #006EC7;
+    --c-navy: #003B5C;
+    --c-dark: #00263D;
+    --c-light-blue: #E6F1FA;
+    --c-bg: #F4F6F9;
+    --c-card: #FFFFFF;
+    --c-border: #D6E0EB;
+    --c-text: #1E293B;
+    --c-amber: #E5A900;
+    --c-amber-bg: #FFF8E1;
+    --c-teal: #00857C;
+    --c-red: #C83E37;
+    --c-red-bg: #FDF2F2;
+  }.R{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }.R{
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    background-color: #E2E8F0;
+    color: var(--c-text);
+    display: flex;
+    justify-content: center;
+    padding: 32px 16px;
+    line-height: 1.45;
+  }.R .infographic{
+    width: 100%;
+    max-width: 960px;
+    background-color: var(--c-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(0, 38, 61, 0.14);
+    border: 1px solid var(--c-border);
+  }.R /* Header */
+  .header{
+    background:#EAF1F8;color:#00263D;border-bottom:4px solid #003B5C;
+    padding: 32px 40px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+  }.R .header-text h1{
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }.R .header-text p{
+    font-size: 15px;
+    color:#334155;font-weight:400;
+  }.R .b-logo{
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    padding-top: 2px;
+  }.R .b-logo-inner{
+    position: relative;
+    padding-right: 14px;
+    text-align: right;
+  }.R .b-wordmark{
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: #FFFFFF;
+    line-height: 1;
+  }.R .b-se{
+    font-size: 10px;
+    font-weight: 600;
+    color: #CBD5E1;
+    letter-spacing: 1px;
+    margin-top: 2px;
+  }.R .b-bracket{
+    width: 12px;
+    height: 44px;
+    border-right: 2px solid #FFFFFF;
+    border-bottom: 2px solid #FFFFFF;
+    border-bottom-right-radius: 10px;
+  }.R /* Main Sections */
+  .main{
+    padding: 28px 36px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }.R .zone{
+    border-radius: 12px;
+    padding: 24px;
+    position: relative;
+  }.R .zone-risk{
+    background-color: var(--c-red-bg);
+    border: 1.5px solid #E5B8B5;
+  }.R .zone-growth{
+    background-color: var(--c-light-blue);
+    border: 1.5px solid #B6D4EE;
+  }.R .zone-pill{
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 6px;
+    font-size: 13.5px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }.R .zone-risk .zone-pill{
+    background-color: var(--c-dark);
+    color: #FFFFFF;
+    border-left: 5px solid var(--c-red);
+  }.R .zone-growth .zone-pill{
+    background-color: var(--c-blue);
+    color: #FFFFFF;
+  }.R .grid-3{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }.R .grid-2{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }.R .card{
+    background-color: var(--c-card);
+    border: 1px solid var(--c-border);
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(0, 59, 92, 0.05);
+  }.R .card-risk{
+    text-align: center;
+    align-items: center;
+  }.R .card-title{
+    font-size: 15.5px;
+    font-weight: 800;
+    color: var(--c-dark);
+    margin-bottom: 12px;
+    line-height: 1.3;
+  }.R .card-desc{
+    font-size: 13px;
+    color: var(--c-text);
+    margin-bottom: 14px;
+  }.R .illustration{
+    width: 100%;
+    height: 112px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+  }.R .badge{
+    display: inline-block;
+    background-color: var(--c-amber-bg);
+    border-left: 4px solid var(--c-amber);
+    color: var(--c-dark);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 11px;
+    border-radius: 4px;
+  }.R /* Footer */
+  .footer{
+    background-color:#EAF1F8;color:#00263D;border-top:4px solid #003B5C;padding: 20px 36px;
+  }.R .footer-main{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 14.5px;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }.R .footer-tag{
+    background-color: var(--c-amber);
+    color: var(--c-dark);
+    font-weight: 800;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    flex-shrink: 0;
+  }.R .footer-meta{
+    font-size: 11.5px;
+    color:#526071;border-top:1px solid rgba(0,38,61,.15);
+    padding-top: 8px;
+    display: flex;
+    justify-content: space-between;
+  }@media (max-width: 768px) {.R .header{
+      flex-direction: column;
+    }.R .grid-3,.R .grid-2{
+      grid-template-columns: 1fr;
+    }}
+.L,.R{padding:0!important;display:block!important;background:none!important;flex:1}
+.L .infographic,.R .infographic{max-width:none;height:100%;display:flex;flex-direction:column}
+.L .content,.R .main{flex:1}
+@media(max-width:1300px){.duo{flex-direction:column}}
+</style></head><body><style>.sitenav{position:sticky;top:0;z-index:50;background:#fff;color:#1E4D3B;border-bottom:1px solid #dfe5e1;box-shadow:0 1px 4px rgba(0,0,0,.04);font:600 13px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;gap:4px;align-items:center;padding:6px 14px;flex-wrap:wrap}.sitenav a{color:#1E4D3B;text-decoration:none;padding:5px 10px;border-radius:4px}.sitenav a:hover{background:#F1F6F2}.sitenav a.on{background:#E3EEE7}.sitenav .br{color:#5b6660;font-weight:400;margin-left:auto}@media print{.sitenav{display:none}}</style><nav class="sitenav"><a href="../" class="">Start</a><a href="../workshop-1/" class="">Workshop 1 · Priorisierung</a><a href="../workshop-2/" class="">Workshop 2 · Projektplanung</a><a href="../markt/" class="on">Marktumfeld</a><a href="../annahmen/" class="">Annahmen</a><span class="br">Marktumfeld: PV-Markt und Objektgeschäft</span></nav><div class="duo"><div class="col L"><div class="infographic">
+  <!-- Header -->
+  <header class="header">
+    <div class="header-text">
+      <h1>Der deutsche PV-Markt im Wandel (2024–2026)</h1>
+      <p>Die 5 wichtigsten Veränderungen der letzten zwei Jahre | Markt- und Transformationsanalyse</p>
+    </div>
+    
+  </header>
+
+  <!-- Sub-Banner -->
+  <div class="sub-banner">
+    <span>2024 &rarr; 2026: Von der Boom-Euphorie zur Marktkonsolidierung</span>
+  </div>
+
+  <!-- Cards Grid -->
+  <main class="content">
+    <!-- Card 1 -->
+    <section class="card">
+      <div>
+        <h2 class="card-title">1. Einbruch im Eigenheim-Segment</h2>
+        <div class="illustration">
+          <svg viewBox="0 0 280 110" width="260" height="105">
+            <!-- House -->
+            <polygon points="30,52 68,24 106,52" fill="#DCE8F2" stroke="#003B5C" stroke-width="2"/>
+            <rect x="38" y="52" width="60" height="44" fill="#FFFFFF" stroke="#003B5C" stroke-width="2"/>
+            <rect x="46" y="60" width="16" height="16" fill="#8AB8E6" stroke="#003B5C" stroke-width="1.5"/>
+            <rect x="74" y="60" width="16" height="16" fill="#8AB8E6" stroke="#003B5C" stroke-width="1.5"/>
+            <rect x="61" y="78" width="14" height="18" fill="#006EC7" stroke="#003B5C" stroke-width="1.5"/>
+            <!-- Solar roof -->
+            <polygon points="46,44 68,28 90,44" fill="#006EC7" stroke="#003B5C" stroke-width="1.5"/>
+            <!-- Red downward arrow -->
+            <path d="M98,24 L116,38 L124,31 L142,46" fill="none" stroke="#C83E37" stroke-width="3.5" stroke-linecap="round"/>
+            <polygon points="146,49 135,48 142,39" fill="#C83E37"/>
+            <!-- Solar Park -->
+            <g transform="translate(158, 42)">
+              <polygon points="10,28 38,14 54,28 26,42" fill="#006EC7" stroke="#003B5C" stroke-width="1.5"/>
+              <line x1="24" y1="35" x2="24" y2="50" stroke="#003B5C" stroke-width="2"/>
+              <polygon points="48,36 76,22 92,36 64,50" fill="#006EC7" stroke="#003B5C" stroke-width="1.5"/>
+              <line x1="62" y1="43" x2="62" y2="56" stroke="#003B5C" stroke-width="2"/>
+            </g>
+            <!-- Green upward arrow -->
+            <path d="M174,34 L194,20 L204,26 L228,12" fill="none" stroke="#00857C" stroke-width="3.5" stroke-linecap="round"/>
+            <polygon points="233,9 221,10 227,19" fill="#00857C"/>
+          </svg>
+        </div>
+        <p class="card-body">Aufdach-Anlagen bis 10 kWp schrumpfen um 30–40 %. Der Zubau verlagert sich zunehmend auf gewerbliche Dächer und Freiflächen-Solarparks.</p>
+      </div>
+      <div>
+        <span class="badge">&minus;30 % bis &minus;40 % Kleinanlagen</span>
+      </div>
+    </section>
+
+    <!-- Card 2 -->
+    <section class="card">
+      <div>
+        <h2 class="card-title">2. Historischer Preissturz &amp; Margendruck</h2>
+        <div class="illustration">
+          <svg viewBox="0 0 280 110" width="260" height="105">
+            <!-- PV Panel -->
+            <polygon points="24,25 76,18 92,86 40,94" fill="#006EC7" stroke="#003B5C" stroke-width="2"/>
+            <line x1="50" y1="21" x2="66" y2="90" stroke="#DCE8F2" stroke-width="1.2"/>
+            <line x1="32" y1="56" x2="84" y2="50" stroke="#DCE8F2" stroke-width="1.2"/>
+            <!-- Price drop arrow -->
+            <path d="M98,28 L120,46 L130,38 L154,60" fill="none" stroke="#C83E37" stroke-width="3.5" stroke-linecap="round"/>
+            <polygon points="159,64 147,62 155,53" fill="#C83E37"/>
+            <!-- Euro badge -->
+            <circle cx="144" cy="24" r="14" fill="#FFF8E1" stroke="#003B5C" stroke-width="2"/>
+            <text x="144" y="29" text-anchor="middle" font-size="15" font-weight="800" fill="#003B5C">&euro;</text>
+            <!-- Globe & Boxes -->
+            <circle cx="215" cy="36" r="20" fill="#DCE8F2" stroke="#003B5C" stroke-width="1.8"/>
+            <ellipse cx="215" cy="36" rx="9" ry="20" fill="none" stroke="#006EC7" stroke-width="1.5"/>
+            <line x1="195" y1="36" x2="235" y2="36" stroke="#006EC7" stroke-width="1.5"/>
+            <rect x="180" y="64" width="26" height="24" fill="#E5A900" stroke="#003B5C" stroke-width="1.8"/>
+            <rect x="206" y="58" width="28" height="30" fill="#F6D365" stroke="#003B5C" stroke-width="1.8"/>
+            <rect x="234" y="68" width="22" height="20" fill="#E5A900" stroke="#003B5C" stroke-width="1.8"/>
+          </svg>
+        </div>
+        <p class="card-body">Extremer Preisverfall bei PV-Modulen durch weltweite Überkapazitäten. Starker Margendruck auf Installations- und Montagebetriebe.</p>
+      </div>
+      <div>
+        <span class="badge">Modulpreise auf historischem Tief</span>
+      </div>
+    </section>
+
+    <!-- Card 3 (Full Width) -->
+    <section class="card full-width">
+      <div class="illustration">
+        <svg viewBox="0 0 320 110" width="310" height="105">
+          <!-- Smart Meter -->
+          <rect x="20" y="20" width="46" height="68" rx="5" fill="#FFFFFF" stroke="#003B5C" stroke-width="2"/>
+          <rect x="28" y="30" width="30" height="14" fill="#DCE8F2" stroke="#003B5C" stroke-width="1.5"/>
+          <text x="43" y="40" text-anchor="middle" font-size="8" font-weight="700" fill="#003B5C">kWh</text>
+          <circle cx="43" cy="62" r="5" fill="#00857C"/>
+          <!-- Transmission Tower -->
+          <g transform="translate(95, 14)">
+            <polygon points="22,4 8,82 36,82" fill="none" stroke="#003B5C" stroke-width="2"/>
+            <line x1="6" y1="24" x2="38" y2="24" stroke="#003B5C" stroke-width="2"/>
+            <line x1="2" y1="44" x2="42" y2="44" stroke="#003B5C" stroke-width="2"/>
+            <line x1="12" y1="62" x2="32" y2="62" stroke="#003B5C" stroke-width="2"/>
+          </g>
+          <!-- Price Chart with Negative Zone -->
+          <g transform="translate(162, 20)">
+            <rect x="0" y="0" width="120" height="72" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+            <line x1="8" y1="42" x2="112" y2="42" stroke="#003B5C" stroke-width="1.5" stroke-dasharray="3,2"/>
+            <polyline points="12,32 28,16 44,28 60,12 74,42 86,58 100,48 110,56" fill="none" stroke="#006EC7" stroke-width="2.2"/>
+            <polyline points="74,42 86,58 100,48 110,56" fill="none" stroke="#C83E37" stroke-width="2.5"/>
+            <text x="98" y="36" font-size="9" font-weight="700" fill="#C83E37">&minus;&euro;</text>
+          </g>
+          <!-- Paragraph Symbol -->
+          <text x="296" y="38" font-size="26" font-weight="800" fill="#003B5C">&sect;</text>
+        </svg>
+      </div>
+      <div>
+        <h2 class="card-title">3. Regulatorische Verschärfung</h2>
+        <p class="card-body">Keine EEG-Vergütung bei negativen Strompreisen (seit März 2025). Verpflichtende Steuerbarkeit nach &sect; 14a EnWG sowie Smart-Meter-Pflicht für neue Anlagen erhöhen die technische Komplexität.</p>
+        <span class="badge">&sect; 14a EnWG &amp; Smart-Meter-Pflicht</span>
+      </div>
+    </section>
+
+    <!-- Card 4 -->
+    <section class="card">
+      <div>
+        <h2 class="card-title">4. Marktbereinigung &amp; Insolvenzen</h2>
+        <div class="illustration">
+          <svg viewBox="0 0 280 110" width="260" height="105">
+            <!-- Puzzle blocks -->
+            <rect x="22" y="34" width="32" height="32" rx="4" fill="#006EC7" stroke="#003B5C" stroke-width="2"/>
+            <rect x="54" y="34" width="32" height="32" rx="4" fill="#00857C" stroke="#003B5C" stroke-width="2"/>
+            <rect x="22" y="66" width="32" height="28" rx="4" fill="#8AB8E6" stroke="#003B5C" stroke-width="2"/>
+            <rect x="64" y="14" width="24" height="24" rx="4" transform="rotate(14 64 14)" fill="#C83E37" stroke="#003B5C" stroke-width="1.8"/>
+            <!-- Consolidation Trend -->
+            <g transform="translate(115, 18)">
+              <line x1="10" y1="68" x2="145" y2="68" stroke="#003B5C" stroke-width="2"/>
+              <line x1="10" y1="8" x2="10" y2="68" stroke="#003B5C" stroke-width="2"/>
+              <path d="M18,24 Q65,52 136,56" fill="none" stroke="#006EC7" stroke-width="3"/>
+              <polygon points="142,56 132,51 132,61" fill="#006EC7"/>
+              <rect x="34" y="10" width="102" height="24" rx="4" fill="#E6F1FA" stroke="#006EC7" stroke-width="1.2"/>
+              <text x="85" y="25" text-anchor="middle" font-size="9.5" font-weight="700" fill="#003B5C">Zolar, EKD, Wegatech</text>
+            </g>
+          </svg>
+        </div>
+        <p class="card-body">Das Ende des unkontrollierten Booms: Insolvenzen namhafter Plattform-Akteure und Konsolidierung durch kapitalstarke Gruppen &amp; Energieversorger.</p>
+      </div>
+      <div>
+        <span class="badge">Konsolidierungswelle</span>
+      </div>
+    </section>
+
+    <!-- Card 5 -->
+    <section class="card">
+      <div>
+        <h2 class="card-title">5. Vom PV-Dach zum vernetzten Ökosystem</h2>
+        <div class="illustration">
+          <svg viewBox="0 0 280 110" width="260" height="105">
+            <!-- Battery -->
+            <rect x="18" y="34" width="28" height="52" rx="4" fill="#DCE8F2" stroke="#003B5C" stroke-width="2"/>
+            <rect x="26" y="28" width="12" height="6" fill="#003B5C"/>
+            <polygon points="34,46 26,60 32,60 30,74 39,58 33,58" fill="#00857C"/>
+            <!-- Heat pump -->
+            <rect x="58" y="48" width="36" height="38" rx="4" fill="#FFFFFF" stroke="#003B5C" stroke-width="2"/>
+            <circle cx="74" cy="67" r="11" fill="#8AB8E6" stroke="#003B5C" stroke-width="1.5"/>
+            <!-- House -->
+            <polygon points="104,48 136,24 168,48" fill="#006EC7" stroke="#003B5C" stroke-width="2"/>
+            <rect x="112" y="48" width="48" height="38" fill="#FFFFFF" stroke="#003B5C" stroke-width="2"/>
+            <!-- Wallbox -->
+            <rect x="174" y="44" width="26" height="42" rx="4" fill="#DCE8F2" stroke="#003B5C" stroke-width="2"/>
+            <circle cx="187" cy="60" r="6" fill="#006EC7"/>
+            <!-- App / Smart Control -->
+            <rect x="218" y="24" width="42" height="68" rx="6" fill="#FFFFFF" stroke="#003B5C" stroke-width="2"/>
+            <circle cx="239" cy="52" r="12" fill="#FFF8E1" stroke="#E5A900" stroke-width="2"/>
+            <polygon points="241,44 235,53 239,53 237,61 244,51 240,51" fill="#003B5C"/>
+            <!-- Connection lines -->
+            <line x1="46" y1="62" x2="58" y2="62" stroke="#00857C" stroke-width="1.8" stroke-dasharray="3,2"/>
+            <line x1="160" y1="62" x2="174" y2="62" stroke="#00857C" stroke-width="1.8" stroke-dasharray="3,2"/>
+            <line x1="200" y1="62" x2="218" y2="62" stroke="#00857C" stroke-width="1.8" stroke-dasharray="3,2"/>
+          </svg>
+        </div>
+        <p class="card-body">Vom reinen PV-Verkauf zum integrierten Energiemanagement: Speicher, Wärmepumpen, Wallboxen und dynamische Stromtarife rücken ins Zentrum.</p>
+      </div>
+      <div>
+        <span class="badge">Speicher &amp; Smart Energy Management</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-main">
+      <span class="footer-tag">Fazit</span>
+      <span>Der Markt verlagert sich von der reinen Dach-Montage hin zum vernetzten, intelligenten Energiemanagement.</span>
+    </div>
+    <div class="footer-meta">
+      <span>Markt-Update 2026</span>
+      <span>Quelle: Branchenanalyse Deutscher PV-Markt</span>
+    </div>
+  </footer>
+</div></div><div class="col R"><div class="infographic">
+  <!-- Header -->
+  <header class="header">
+    <div class="header-text">
+      <h1>PV im Objektgeschäft:<br>Wo lohnt es sich?</h1>
+      <p>Strategische Einordnung für PV-Anbieter &amp; Mittelstand (2026) | Markt- und Potenzialanalyse</p>
+    </div>
+    
+  </header>
+
+  <main class="main">
+    <!-- Risk Zone -->
+    <section class="zone zone-risk">
+      <div class="zone-pill">Nicht lohnend: Klassischer Bauträger-Neubau</div>
+      <div class="grid-3">
+        <!-- Risk 1 -->
+        <div class="card card-risk">
+          <h2 class="card-title">1,5–3 J. Vorlauf &amp;<br>Baustopp-Risiko</h2>
+          <div class="illustration">
+            <svg viewBox="0 0 180 105" width="165" height="96">
+              <!-- Crane -->
+              <line x1="42" y1="15" x2="42" y2="92" stroke="#003B5C" stroke-width="2.5"/>
+              <line x1="25" y1="26" x2="108" y2="26" stroke="#003B5C" stroke-width="2.5"/>
+              <line x1="42" y1="15" x2="102" y2="26" stroke="#003B5C" stroke-width="1.5"/>
+              <line x1="94" y1="26" x2="94" y2="46" stroke="#003B5C" stroke-width="1.5"/>
+              <!-- Unfinished building -->
+              <rect x="54" y="48" width="44" height="44" fill="#DCE8F2" stroke="#003B5C" stroke-width="2"/>
+              <rect x="62" y="56" width="10" height="10" fill="#FFFFFF" stroke="#003B5C" stroke-width="1.2"/>
+              <rect x="78" y="56" width="10" height="10" fill="#FFFFFF" stroke="#003B5C" stroke-width="1.2"/>
+              <!-- Clock -->
+              <circle cx="126" cy="30" r="16" fill="#FFFFFF" stroke="#C83E37" stroke-width="2"/>
+              <polyline points="126,20 126,30 133,34" fill="none" stroke="#003B5C" stroke-width="2"/>
+              <!-- Warning Triangle -->
+              <polygon points="126,62 108,92 144,92" fill="#FFF8E1" stroke="#E5A900" stroke-width="2"/>
+              <text x="126" y="87" text-anchor="middle" font-size="16" font-weight="800" fill="#003B5C">!</text>
+            </svg>
+          </div>
+          <p class="card-desc">Hohes Stornorisiko durch stillstehende Bauprojekte und lange Genehmigungszyklen.</p>
+        </div>
+
+        <!-- Risk 2 -->
+        <div class="card card-risk">
+          <h2 class="card-title">Harter Preiskampf<br>(GU-Vergabe)</h2>
+          <div class="illustration">
+            <svg viewBox="0 0 180 105" width="165" height="96">
+              <!-- Downward Arrows -->
+              <path d="M52,18 L52,58 L44,50 M52,58 L60,50" fill="none" stroke="#C83E37" stroke-width="3" stroke-linecap="round"/>
+              <path d="M88,12 L88,68 L78,58 M88,68 L98,58" fill="none" stroke="#006EC7" stroke-width="4" stroke-linecap="round"/>
+              <path d="M128,22 L128,62 L120,54 M128,62 L136,54" fill="none" stroke="#C83E37" stroke-width="3" stroke-linecap="round"/>
+              <!-- Money & Coins -->
+              <circle cx="114" cy="24" r="13" fill="#FFF8E1" stroke="#003B5C" stroke-width="1.8"/>
+              <text x="114" y="29" text-anchor="middle" font-size="14" font-weight="800" fill="#003B5C">&euro;</text>
+              <ellipse cx="106" cy="86" rx="14" ry="5" fill="#E5A900" stroke="#003B5C" stroke-width="1.5"/>
+              <ellipse cx="106" cy="80" rx="14" ry="5" fill="#F6D365" stroke="#003B5C" stroke-width="1.5"/>
+              <ellipse cx="132" cy="86" rx="12" ry="4.5" fill="#E5A900" stroke="#003B5C" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <p class="card-desc">Generalunternehmer vergeben Gewerke rein über den niedrigsten Preis und drücken die Marge.</p>
+        </div>
+
+        <!-- Risk 3 -->
+        <div class="card card-risk">
+          <h2 class="card-title">Insolvenz- &amp;<br>Zahlungsausfallrisiko</h2>
+          <div class="illustration">
+            <svg viewBox="0 0 180 105" width="165" height="96">
+              <!-- Cracked Shield -->
+              <path d="M44,20 L74,12 L104,20 L104,52 C104,72 74,88 74,88 C74,88 44,72 44,52 Z" fill="#DCE8F2" stroke="#003B5C" stroke-width="2"/>
+              <polyline points="74,12 68,36 80,48 70,66 76,86" fill="none" stroke="#C83E37" stroke-width="2.5"/>
+              <!-- Invoice -->
+              <rect x="112" y="24" width="42" height="54" rx="3" fill="#FFFFFF" stroke="#003B5C" stroke-width="1.8"/>
+              <text x="124" y="42" font-size="13" font-weight="800" fill="#C83E37">&euro;</text>
+              <line x1="120" y1="52" x2="146" y2="52" stroke="#94A3B8" stroke-width="2"/>
+              <line x1="120" y1="60" x2="140" y2="60" stroke="#94A3B8" stroke-width="2"/>
+              <!-- Alert -->
+              <polygon points="148,64 134,88 162,88" fill="#C83E37" stroke="#003B5C" stroke-width="1.5"/>
+              <text x="148" y="84" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">!</text>
+            </svg>
+          </div>
+          <p class="card-desc">Rekord-Insolvenzen bei Projektentwicklern gefährden offene Forderungen während der Bauphase.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Growth Zone -->
+    <section class="zone zone-growth">
+      <div class="zone-pill">Lohnend: 4 Wachstumsfelder</div>
+      <div class="grid-2">
+        <!-- Growth 1 -->
+        <div class="card">
+          <div>
+            <h2 class="card-title">1. Gewerbe &amp; Industrie (C&amp;I)</h2>
+            <div class="illustration">
+              <svg viewBox="0 0 280 105" width="260" height="98">
+                <!-- Factory -->
+                <polygon points="36,52 68,36 68,52 100,36 100,52 132,36 132,52 164,36 164,90 36,90" fill="#DCE8F2" stroke="#003B5C" stroke-width="2"/>
+                <rect x="24" y="24" width="12" height="66" fill="#FFFFFF" stroke="#003B5C" stroke-width="2"/>
+                <!-- PV Panels on Sawtooth Roof -->
+                <polygon points="44,46 66,35 66,46" fill="#006EC7"/>
+                <polygon points="76,46 98,35 98,46" fill="#006EC7"/>
+                <polygon points="108,46 130,35 130,46" fill="#006EC7"/>
+                <polygon points="140,46 162,35 162,46" fill="#006EC7"/>
+                <!-- Windows -->
+                <rect x="48" y="64" width="16" height="14" fill="#FFFFFF" stroke="#003B5C" stroke-width="1.5"/>
+                <rect x="74" y="64" width="16" height="14" fill="#FFFFFF" stroke="#003B5C" stroke-width="1.5"/>
+                <rect x="100" y="64" width="16" height="14" fill="#FFFFFF" stroke="#003B5C" stroke-width="1.5"/>
+                <!-- Gauge -->
+                <circle cx="215" cy="36" r="20" fill="#FFFFFF" stroke="#003B5C" stroke-width="2"/>
+                <path d="M201,40 A15,15 0 0,1 229,40" fill="none" stroke="#00857C" stroke-width="3.5"/>
+                <line x1="215" y1="38" x2="225" y2="27" stroke="#C83E37" stroke-width="2.5"/>
+                <text x="215" y="50" text-anchor="middle" font-size="9" font-weight="800" fill="#003B5C">kWp</text>
+                <!-- Lightning -->
+                <polygon points="218,64 208,80 215,80 212,94 225,77 218,77" fill="#E5A900" stroke="#003B5C" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <p class="card-desc">Hoher Tagesverbrauch trifft direkt auf Solarproduktion – starke Rendite durch vermiedenen Strombezug.</p>
+          </div>
+          <div>
+            <span class="badge">100–1.000 kWp | 18–25 ct/kWh Eigenverbrauch</span>
+          </div>
+        </div>
+
+        <!-- Growth 2 -->
+        <div class="card">
+          <div>
+            <h2 class="card-title">2. Bestandssanierung &amp; ESG</h2>
+            <div class="illustration">
+              <svg viewBox="0 0 280 105" width="260" height="98">
+                <!-- ESG Leaf -->
+                <path d="M48,38 C48,20 72,18 72,18 C72,18 72,42 54,42 Z" fill="#00857C" stroke="#003B5C" stroke-width="1.8"/>
+                <!-- Apartment Buildings -->
+                <rect x="86" y="24" width="44" height="68" fill="#DCE8F2" stroke="#003B5C" stroke-width="2"/>
+                <polygon points="82,24 108,12 134,24" fill="#006EC7" stroke="#003B5C" stroke-width="1.8"/>
+                <rect x="94" y="34" width="10" height="10" fill="#FFFFFF" stroke="#003B5C" stroke-width="1.2"/>
+                <rect x="112" y="34" width="10" height="10" fill="#FFFFFF" stroke="#003B5C" stroke-width="1.2"/>
+                <rect x="94" y="52" width="10" height="10" fill="#FFFFFF" stroke="#003B5C" stroke-width="1.2"/>
+                <rect x="112" y="52" width="10" height="10" fill="#FFFFFF" stroke="#003B5C" stroke-width="1.2"/>
+                <rect x="136" y="34" width="40" height="58" fill="#FFFFFF" stroke="#003B5C" stroke-width="2"/>
+                <polygon points="132,34 156,22 180,34" fill="#006EC7" stroke="#003B5C" stroke-width="1.8"/>
+                <rect x="144" y="44" width="9" height="9" fill="#8AB8E6" stroke="#003B5C" stroke-width="1.2"/>
+                <rect x="159" y="44" width="9" height="9" fill="#8AB8E6" stroke="#003B5C" stroke-width="1.2"/>
+                <rect x="144" y="60" width="9" height="9" fill="#8AB8E6" stroke="#003B5C" stroke-width="1.2"/>
+                <rect x="159" y="60" width="9" height="9" fill="#8AB8E6" stroke="#003B5C" stroke-width="1.2"/>
+                <!-- Portfolio Houses -->
+                <g transform="translate(204, 16)">
+                  <polygon points="8,14 20,4 32,14" fill="#006EC7" stroke="#003B5C" stroke-width="1.5"/>
+                  <rect x="11" y="14" width="18" height="14" fill="#DCE8F2" stroke="#003B5C" stroke-width="1.5"/>
+                </g>
+                <g transform="translate(222, 42)">
+                  <polygon points="8,14 20,4 32,14" fill="#006EC7" stroke="#003B5C" stroke-width="1.5"/>
+                  <rect x="11" y="14" width="18" height="14" fill="#DCE8F2" stroke="#003B5C" stroke-width="1.5"/>
+                </g>
+                <g transform="translate(200, 66)">
+                  <polygon points="8,14 20,4 32,14" fill="#006EC7" stroke="#003B5C" stroke-width="1.5"/>
+                  <rect x="11" y="14" width="18" height="14" fill="#DCE8F2" stroke="#003B5C" stroke-width="1.5"/>
+                </g>
+              </svg>
+            </div>
+            <p class="card-desc">Rahmenverträge über ganze Dach-Portfolios sowie Gemeinschaftliche Gebäudeversorgung (GGV) im Bestand.</p>
+          </div>
+          <div>
+            <span class="badge">Wohnungsbestände, Dach-Portfolios, GGV</span>
+          </div>
+        </div>
+
+        <!-- Growth 3 -->
+        <div class="card">
+          <div>
+            <h2 class="card-title">3. Öffentliche Objekte</h2>
+            <div class="illustration">
+              <svg viewBox="0 0 280 105" width="260" height="98">
+                <!-- Public Building -->
+                <polygon points="56,42 126,18 196,42" fill="#006EC7" stroke="#003B5C" stroke-width="2"/>
+                <line x1="126" y1="6" x2="126" y2="18" stroke="#003B5C" stroke-width="2"/>
+                <rect x="126" y="6" width="14" height="8" fill="#E5A900" stroke="#003B5C" stroke-width="1.2"/>
+                <rect x="64" y="42" width="124" height="50" fill="#DCE8F2" stroke="#003B5C" stroke-width="2"/>
+                <rect x="114" y="62" width="24" height="30" fill="#FFFFFF" stroke="#003B5C" stroke-width="1.8"/>
+                <rect x="76" y="54" width="14" height="14" fill="#FFFFFF" stroke="#003B5C" stroke-width="1.5"/>
+                <rect x="162" y="54" width="14" height="14" fill="#FFFFFF" stroke="#003B5C" stroke-width="1.5"/>
+                <!-- Checkmark Ribbon -->
+                <circle cx="212" cy="34" r="16" fill="#FFF8E1" stroke="#003B5C" stroke-width="2"/>
+                <polyline points="205,34 210,40 220,28" fill="none" stroke="#00857C" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <p class="card-desc">Energetische Nachrüstung von Schulen, Sporthallen und Verwaltungen mit zuverlässiger Haushaltsfinanzierung.</p>
+          </div>
+          <div>
+            <span class="badge">Kommunaler Bestand | 100 % Zahlungssicherheit</span>
+          </div>
+        </div>
+
+        <!-- Growth 4 -->
+        <div class="card">
+          <div>
+            <h2 class="card-title">4. PV + Speicher + Ladeinfrastruktur</h2>
+            <div class="illustration">
+              <svg viewBox="0 0 280 105" width="260" height="98">
+                <!-- PV Module -->
+                <polygon points="24,68 54,32 104,32 74,68" fill="#006EC7" stroke="#003B5C" stroke-width="2"/>
+                <line x1="49" y1="68" x2="79" y2="32" stroke="#DCE8F2" stroke-width="1.5"/>
+                <line x1="39" y1="50" x2="89" y2="50" stroke="#DCE8F2" stroke-width="1.5"/>
+                <line x1="64" y1="68" x2="64" y2="86" stroke="#003B5C" stroke-width="2.5"/>
+                <!-- Large Battery -->
+                <rect x="124" y="28" width="38" height="58" rx="5" fill="#FFFFFF" stroke="#003B5C" stroke-width="2"/>
+                <rect x="136" y="21" width="14" height="7" fill="#003B5C"/>
+                <rect x="131" y="42" width="24" height="8" fill="#00857C"/>
+                <rect x="131" y="54" width="24" height="8" fill="#006EC7"/>
+                <rect x="131" y="66" width="24" height="8" fill="#8AB8E6"/>
+                <!-- Charging Station -->
+                <rect x="196" y="26" width="38" height="60" rx="6" fill="#DCE8F2" stroke="#003B5C" stroke-width="2"/>
+                <rect x="204" y="36" width="22" height="18" rx="2" fill="#FFFFFF" stroke="#003B5C" stroke-width="1.5"/>
+                <polygon points="217,39 211,46 215,46 213,52 220,44 216,44" fill="#E5A900"/>
+                <path d="M234,58 C248,58 248,78 234,78" fill="none" stroke="#003B5C" stroke-width="2.2"/>
+                <!-- Arrows -->
+                <line x1="94" y1="56" x2="120" y2="56" stroke="#00857C" stroke-width="2"/>
+                <line x1="162" y1="56" x2="192" y2="56" stroke="#00857C" stroke-width="2"/>
+              </svg>
+            </div>
+            <p class="card-desc">Integrierte Gesamtlösungen für E-Flotten und Lastmanagement inklusive langfristiger Betriebsführung (O&amp;M).</p>
+          </div>
+          <div>
+            <span class="badge">Sektorenkopplung &amp; O&amp;M-Verträge</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-main">
+      <span class="footer-tag">Fazit</span>
+      <span>Ausstieg aus riskanten Neubau-Ausschreibungen &ndash; Einstieg ins Gewerbe-, Bestands- &amp; Gesamtsystemgeschäft.</span>
+    </div>
+    <div class="footer-meta">
+      <span>Strategische Analyse 2026</span>
+      <span>Quelle: Markt- und Potenzialanalyse PV-Objektgeschäft</span>
+    </div>
+  </footer>
+</div></div></div></body></html>
